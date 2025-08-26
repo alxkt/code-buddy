@@ -47,3 +47,6 @@ class TestCalculator(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+    # import sys
+    # import unittest
+    # unittest.main(testRunner=unittest.TextTestRunner(stream=sys.stdout, verbosity=1))
